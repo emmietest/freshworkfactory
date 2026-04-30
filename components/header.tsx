@@ -50,13 +50,12 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-            <span className="font-mono text-lg font-bold text-primary-foreground">P</span>
-          </div>
-          <span className="font-mono text-2xl font-bold tracking-tight text-foreground">
-            Printec
-          </span>
+        <Link href="/" className="flex items-center">
+          <img
+            src="/images/FW_logo.png"
+            alt="Logo"
+            className="h-12 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop Nav */}

@@ -21,12 +21,12 @@ export default function Home() {
         <FeatureStrip />
         <HowItWorks />
         {/* <Categories /> */}
-        <Reasons />
+        {/* <Reasons /> */}
         {/* <Products /> */}
-        <Features />
+        {/* <Features /> */}
         <BulkCTA />
         {/* <Partners /> */}
-        <Testimonials />
+        {/* <Testimonials /> */}
         {/* <DropShipping /> */}
         {/* <Blog /> */}
       </main>

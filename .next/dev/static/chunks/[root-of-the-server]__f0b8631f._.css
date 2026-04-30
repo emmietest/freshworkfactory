@@ -2530,11 +2530,6 @@
     line-height: var(--tw-leading, var(--text-4xl--line-height));
   }
 
-  .text-5xl {
-    font-size: var(--text-5xl);
-    line-height: var(--tw-leading, var(--text-5xl--line-height));
-  }
-
   .text-base {
     font-size: var(--text-base);
     line-height: var(--tw-leading, var(--text-base--line-height));
@@ -2782,16 +2777,6 @@
   @supports (color: color-mix(in lab, red, red)) {
     .text-primary-foreground\/70 {
       color: color-mix(in oklab, var(--primary-foreground) 70%, transparent);
-    }
-  }
-
-  .text-primary\/20 {
-    color: var(--primary);
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .text-primary\/20 {
-      color: color-mix(in oklab, var(--primary) 20%, transparent);
     }
   }
 
@@ -3142,18 +3127,6 @@
   @media (hover: hover) {
     .group-hover\:text-primary:is(:where(.group):hover *) {
       color: var(--primary);
-    }
-  }
-
-  @media (hover: hover) {
-    .group-hover\:text-primary\/40:is(:where(.group):hover *) {
-      color: var(--primary);
-    }
-
-    @supports (color: color-mix(in lab, red, red)) {
-      .group-hover\:text-primary\/40:is(:where(.group):hover *) {
-        color: color-mix(in oklab, var(--primary) 40%, transparent);
-      }
     }
   }
 

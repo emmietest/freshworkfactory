@@ -1,6 +1,6 @@
 var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/app/page.js")
-R.c("server/chunks/ssr/node_modules__pnpm_c362d7cf._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__5e70a1a4._.js")
+R.c("server/chunks/ssr/node_modules__pnpm_b080738e._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__2d47f549._.js")
 R.c("server/chunks/ssr/979b6_next_dist_85bf70a1._.js")
 R.c("server/chunks/ssr/[externals]__64c3e31e._.js")
 R.c("server/chunks/ssr/979b6_next_dist_client_components_builtin_global-error_ca73ce3d.js")
